@@ -109,10 +109,3 @@ Customer-Shopping-Behavior-Analysis/
 
 ---
 
-## 👨‍💻 Author
-
-**Your Name**
-
-🔗 [LinkedIn](YOUR_LINKEDIN_URL) | [GitHub](YOUR_GITHUB_URL)
-
-⭐ If you find this project useful, don't forget to star the repository!
